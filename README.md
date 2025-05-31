@@ -1,5 +1,6 @@
-The Perfect Guess - Number Guessing Game 🎯
-A simple and interactive Python game where players try to guess a randomly generated number with helpful hints along the way!
+The Perfect Guess - 
+Number Guessing Game 
+🎯 A simple and interactive Python game where players try to guess a randomly generated number with helpful hints along the way!
 How It Works
 The computer generates a random number between 1 and 100, and you have to guess it! After each guess, you'll receive feedback to help you narrow down the correct answer:
 
